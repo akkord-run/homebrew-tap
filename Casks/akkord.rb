@@ -2,7 +2,7 @@ cask "akkord" do
   arch arm: "arm64"
 
   version "1.0.0"
-  sha256 "1763280293a06d67e12c9ee523b6d20544ccac60fb6adf17220bee81ab86e83c"
+  sha256 "9a7a4c10dec2fa1c1626acb4013923b55070473c1c9683d7cfc5e7b20045f918"
 
   url "https://github.com/akkord-run/akkord-releases/releases/download/v#{version}/Akkord-#{version}-#{arch}.dmg",
       verified: "github.com/akkord-run/akkord-releases/"
