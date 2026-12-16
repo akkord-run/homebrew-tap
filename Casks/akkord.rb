@@ -3,7 +3,7 @@
 # published to `akkord-run/akkord-releases` and syncs this cask to `akkord-run/homebrew-tap` (`Casks/akkord.rb`).
 cask "akkord" do
   version "1.0.0"
-  sha256 "6ea014c195be9a919329cddd040755b61f17e7e68709faf43a16cddb2cde7df5"
+  sha256 "8c416722bfba7b2ac4aa0671152f210991893e9e3dc9473e6c7ad44e4fd7eea6"
 
   url "https://github.com/akkord-run/akkord-releases/releases/download/v#{version}/Akkord-#{version}-arm64.dmg",
       verified: "github.com/akkord-run/akkord-releases/"
