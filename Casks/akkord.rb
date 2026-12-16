@@ -1,12 +1,11 @@
-# Homebrew Cask template for Akkord Desktop (`brew install --cask akkord-run/tap/akkord`).
-# Release automation populates `sha256` from the signed & Apple-notarized DMG artifact
-# published to `akkord-run/akkord-releases` and syncs this cask to `akkord-run/homebrew-tap` (`Casks/akkord.rb`).
 cask "akkord" do
-  version "1.0.0"
-  sha256 "8c416722bfba7b2ac4aa0671152f210991893e9e3dc9473e6c7ad44e4fd7eea6"
+  arch arm: "-arm64", intel: ""
 
-  url "https://github.com/akkord-run/akkord-releases/releases/download/v#{version}/Akkord-#{version}-arm64.dmg",
-      verified: "github.com/akkord-run/akkord-releases/"
+  version "1.0.0"
+  sha256 arm:   "8c416722bfba7b2ac4aa0671152f210991893e9e3dc9473e6c7ad44e4fd7eea6",
+         intel: "3403e4e1dd09b58692744a35435ec910c29f82426403fe70d052bb4b0b4596f6"
+
+  url "https://github.com/akkord-run/akkord-releases/releases/download/v#{version}/Akkord-#{version}#{arch}.dmg"
   name "Akkord"
   desc "Local-first multi-agent orchestration workspace, MCP server, and mobile bridge"
   homepage "https://akkord.run"
@@ -17,8 +16,7 @@ cask "akkord" do
   end
 
   auto_updates true
-  depends_on macos: ">= :sonoma"
-  depends_on arch: :arm64
+  depends_on macos: :sonoma
 
   app "Akkord.app"
 
