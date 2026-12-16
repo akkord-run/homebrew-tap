@@ -1,9 +1,9 @@
 cask "akkord" do
   arch arm: "-arm64", intel: ""
 
-  version "1.0.1"
-  sha256 arm:   "46fc62764cb04ca6f6911b20732a04bc09006e5c0efac80ad387b9af6a920a12",
-         intel: "67e1cd29558f2c63ebefb1265f747da73b59a259eecac209012b4f0fc0fd6428"
+  version "1.0.2"
+  sha256 arm:   "e36ffd4582a9be8629dbdcc98595d0f37cb3285095ab06f06354435b06bd6dc3",
+         intel: "cda60a03a7a47b840d573c60dbc006bc4b5e97b1464690d13b13f70575ae7230"
 
   url "https://github.com/akkord-run/akkord-releases/releases/download/v#{version}/Akkord-#{version}#{arch}.dmg"
   name "Akkord"
