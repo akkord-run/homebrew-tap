@@ -2,8 +2,8 @@
 # Release automation populates `sha256` from the signed & Apple-notarized DMG artifact
 # published to `akkord-run/akkord-releases` and syncs this cask to `akkord-run/homebrew-tap` (`Casks/akkord.rb`).
 cask "akkord" do
-  version "1.1.4"
-  sha256 "23d0cab39b7bbc2b75fed1cc11a3dfcfc0489977d632a625f41d6ceb872b273d"
+  version "1.1.5"
+  sha256 "35332dd68f793d5f4d1021763323f5ae782bb01e5268b21426037e24b5026c0e"
 
   url "https://github.com/akkord-run/akkord-releases/releases/download/v#{version}/Akkord-#{version}-arm64.dmg",
       verified: "github.com/akkord-run/akkord-releases/"
